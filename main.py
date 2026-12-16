@@ -6,7 +6,7 @@ load_dotenv()
 api_key = os.getenv("OPENAI_API_KEY")
 
 def main():
-    print("Hello from langchain-course!")
+    print("Hello from LangGraph-course!")
     print(api_key)
 
 
