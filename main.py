@@ -48,7 +48,6 @@ graph = builder.compile()
 print(graph.get_graph().draw_mermaid())
 
 
-
 res = graph.invoke(
     {
         "messages": [
